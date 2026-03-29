@@ -1,0 +1,27 @@
+<svg width="1200" height="1400" viewBox="0 0 1200 1400" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1200" height="1400" rx="56" fill="#0A1214"/>
+<circle cx="980" cy="210" r="220" fill="url(#g1)" fill-opacity="0.55"/>
+<circle cx="250" cy="1170" r="280" fill="url(#g2)" fill-opacity="0.36"/>
+<circle cx="250" cy="250" r="140" fill="#173438" fill-opacity="0.55"/>
+<rect x="86" y="86" width="1028" height="1228" rx="42" stroke="rgba(255,255,255,0.1)" stroke-width="2"/>
+<path d="M684 365C684 305.353 635.647 257 576 257C516.353 257 468 305.353 468 365C468 411.617 497.549 451.33 539 466.265V542H613V466.265C654.451 451.33 684 411.617 684 365Z" fill="#F4FAF8"/>
+<rect x="476" y="560" width="200" height="284" rx="96" fill="#F4FAF8"/>
+<rect x="428" y="636" width="96" height="302" rx="48" transform="rotate(14 428 636)" fill="#F4FAF8"/>
+<rect x="678" y="620" width="96" height="318" rx="48" transform="rotate(-18 678 620)" fill="#F4FAF8"/>
+<rect x="504" y="824" width="84" height="370" rx="42" transform="rotate(8 504 824)" fill="#F4FAF8"/>
+<rect x="628" y="818" width="84" height="376" rx="42" transform="rotate(-10 628 818)" fill="#F4FAF8"/>
+<rect x="324" y="702" width="110" height="52" rx="26" transform="rotate(-14 324 702)" fill="#67E8C9"/>
+<rect x="758" y="718" width="110" height="52" rx="26" transform="rotate(17 758 718)" fill="#67E8C9"/>
+<text x="116" y="1168" fill="#F4FAF8" font-size="180" font-family="Arial, Helvetica, sans-serif" font-weight="800">MK</text>
+<text x="116" y="1244" fill="#8FB8B1" font-size="40" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="2">HEALTH-FIRST TRAINING</text>
+<defs>
+<radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 210) rotate(90) scale(220)">
+<stop stop-color="#67E8C9"/>
+<stop offset="1" stop-color="#67E8C9" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(250 1170) rotate(90) scale(280)">
+<stop stop-color="#1F7A6A"/>
+<stop offset="1" stop-color="#1F7A6A" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>
